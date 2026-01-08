@@ -1,0 +1,3 @@
+auditron-dashboard
+# OR
+python -c "import auditron.app as a; a.run_dashboard()"

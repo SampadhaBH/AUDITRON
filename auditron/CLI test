@@ -1,0 +1,3 @@
+auditron-scan samples/example.pdf --json
+# and
+auditron-scan samples/example.pdf --html my_example_report.html
